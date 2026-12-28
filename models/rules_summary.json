@@ -1,0 +1,56 @@
+{
+  "long_haul_hours": 7.5,
+  "default_thresholds": {
+    "min_support": 0.08,
+    "min_confidence": 0.35,
+    "min_lift": 1.2
+  },
+  "default_n_itemsets": 202,
+  "default_n_rules": 708,
+  "explore_thresholds": {
+    "min_support": 0.05,
+    "min_confidence": 0.25,
+    "min_lift": 1.0
+  },
+  "explore_n_itemsets": 303,
+  "explore_n_rules": 2691,
+  "services_only_n_rules": 9,
+  "highlight_rules": [
+    {
+      "antecedents": [
+        "DichVu_ChoNgoiUuTien"
+      ],
+      "consequents": [
+        "DichVu_HanhLyThem",
+        "DichVu_SuatAn"
+      ],
+      "support": 0.1748,
+      "confidence": 0.5912,
+      "lift": 1.7617
+    },
+    {
+      "antecedents": [
+        "ChuyenBay_ChangDai",
+        "DichVu_ChoNgoiUuTien"
+      ],
+      "consequents": [
+        "DichVu_SuatAn"
+      ],
+      "support": 0.1216,
+      "confidence": 0.7068,
+      "lift": 1.6567
+    },
+    {
+      "antecedents": [
+        "LuuTru_Hon7Ngay",
+        "DichVu_ChoNgoiUuTien"
+      ],
+      "consequents": [
+        "DichVu_SuatAn"
+      ],
+      "support": 0.1152,
+      "confidence": 0.7371,
+      "lift": 1.7278
+    }
+  ]
+}

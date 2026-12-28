@@ -1,0 +1,69 @@
+{
+  "accuracy": 0.6767,
+  "roc_auc": 0.7642,
+  "pr_auc": 0.3406,
+  "precision_complete": 0.2826,
+  "recall_complete": 0.7517,
+  "f1_complete": 0.4108,
+  "baseline_accuracy": 0.8501,
+  "positive_rate": 0.15,
+  "n_train": 39424,
+  "n_test": 9857,
+  "confusion_matrix": [
+    [
+      5559,
+      2820
+    ],
+    [
+      367,
+      1111
+    ]
+  ],
+  "tn": 5559,
+  "fp": 2820,
+  "fn": 367,
+  "tp": 1111,
+  "false_positive_rate": 0.3366,
+  "false_negative_rate": 0.2483,
+  "train_quantile_caps": {
+    "purchase_lead": 410.0,
+    "length_of_stay": 217.0
+  },
+  "leakage_free": true,
+  "class_weight": "balanced",
+  "features_used": [
+    "num_passengers",
+    "purchase_lead",
+    "length_of_stay",
+    "flight_hour",
+    "flight_duration",
+    "wants_extra_baggage",
+    "wants_preferred_seat",
+    "wants_in_flight_meals",
+    "sales_channel",
+    "trip_type",
+    "flight_day",
+    "booking_origin",
+    "route"
+  ],
+  "error_analysis": {
+    "fn_count": 367,
+    "fp_count": 2820,
+    "fn_mean_prob": 0.428,
+    "fp_mean_prob": 0.562,
+    "top_fp_origins": {
+      "Malaysia": 970,
+      "China": 420,
+      "Indonesia": 287,
+      "Japan": 262,
+      "Thailand": 245
+    },
+    "top_fn_origins": {
+      "Australia": 180,
+      "South Korea": 47,
+      "Japan": 34,
+      "India": 17,
+      "China": 15
+    }
+  }
+}

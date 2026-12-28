@@ -1,0 +1,9 @@
+{
+  "n_clusters": 4,
+  "silhouette_score": 0.2462,
+  "pca_explained_variance_ratio": [
+    0.2696,
+    0.245
+  ],
+  "inertia": 140626.6
+}
